@@ -1307,6 +1307,186 @@ const QUESTIONS = [
     correct: 1,
     explanation: "The win ratio is a hierarchical pairwise-comparison statistic: each treated patient is matched against each control patient and compared first on the most clinically important outcome (death), with ties passed down to the next tier (HF hospitalization, then quality-of-life change); the ratio of total \"wins\" to total \"losses\" across all pairs is the win ratio, so 2.42 means repair-group patients won their pairwise comparisons roughly 2.4 times as often as they lost — it is not a percentage and not an absolute risk reduction. The trial's second primary endpoint (a simple time-to-event composite of death or HF hospitalization through 3 years, HR 0.40) is interpretable in ordinary hazard-ratio terms and reinforces the hierarchical result, but the composite win-ratio finding by itself does not isolate a mortality-specific effect, since the 360-patient trial was not powered to detect mortality alone and the composite is driven substantially by its hospitalization and quality-of-life components. Option A confuses a ratio with an absolute percentage-point difference — these are not interchangeable, and the win ratio does not directly state absolute event rates. Option C overclaims a mortality-specific effect that this hierarchical composite design cannot isolate on its own. Option D is wrong: the win ratio is an accepted, pre-specified, clinically interpretable statistic designed precisely for situations like this, where fatal and non-fatal/patient-reported outcomes must be combined into one prioritized endpoint — it is not uninterpretable or invalid.",
     source: "Hausleiter J, et al. \"Tricuspid-Valve Intervention in Heart Failure.\" N Engl J Med. 2026. doi:10.1056/NEJMoa2606934 (TRIC-I-HF trial, ClinicalTrials.gov NCT04634266)."
+  },
+  {
+    id: "w13mon",
+    date: "2026-11-16",
+    day: "Monday",
+    level: 1,
+    levelLabel: "Level 1 · Foundational Recognition",
+    topic: "ECMO Gas Exchange — Sweep Gas vs. Blood Flow",
+    stem: "An ECMO specialist is troubleshooting a patient on VA-ECMO whose post-oxygenator blood gas shows adequate PaO2 but a rising PaCO2. The patient's oxygenation is otherwise acceptable and the team wants to correct the hypercapnia without changing how much oxygen is being delivered by the circuit.\n\nWhich adjustment is the correct first step?",
+    options: [
+      "Increase the sweep gas flow rate across the oxygenator, leaving the blood (pump) flow unchanged",
+      "Increase the blood (pump) flow rate, since this is the primary determinant of CO2 removal",
+      "Increase the fraction of delivered oxygen (FdO2) in the sweep gas",
+      "Nothing can be done — CO2 clearance on ECMO is fixed once blood flow and oxygenator size are set"
+    ],
+    correct: 0,
+    explanation: "On ECMO, CO2 removal and oxygen loading are governed by two different, largely independent circuit variables. CO2 diffuses across the oxygenator membrane extremely efficiently, so sweep gas flow (the countercurrent gas ventilating the membrane) is the primary lever for CO2 clearance — increasing it \"blows off\" more CO2 with little effect on oxygenation. Blood flow (pump speed) is the primary determinant of how much blood is exposed to the membrane and thus how much oxygen can be loaded, which is why option B is backwards — increasing blood flow mainly raises oxygen delivery, not CO2 clearance. Option C is wrong because FdO2 changes the oxygen content of the sweep gas, affecting oxygenation, not the ventilation of CO2 out of the membrane. Option D is wrong because CO2 clearance is very much adjustable independent of oxygenation — this independence is exactly what makes sweep gas and blood flow two separate \"knobs\" for the ECMO team.",
+    source: null
+  },
+  {
+    id: "w13tue",
+    date: "2026-11-17",
+    day: "Tuesday",
+    level: 2,
+    levelLabel: "Level 2 · Applied Pharmacology",
+    topic: "Nephrotoxin Stewardship — Vancomycin and Piperacillin-Tazobactam",
+    stem: "A post-CABG patient with sternal wound concerns is started on vancomycin, dosed to a higher trough target for presumed MRSA, and piperacillin-tazobactam for broad empiric coverage. Over the next several days the creatinine rises.\n\nWhich statement about this combination is correct, and which of the following antibiotics would not need dose adjustment if this patient develops progressive AKI?",
+    options: [
+      "Piperacillin-tazobactam may potentiate vancomycin-associated nephrotoxicity (mechanism unclear), and of the options listed, ceftriaxone is one of the few antimicrobials that does not require dose adjustment in AKI",
+      "Linezolid requires aggressive dose reduction in AKI, and its co-administration — not piperacillin-tazobactam's — is the recognized driver of vancomycin nephrotoxicity",
+      "Azithromycin is a classic cause of acute tubular necrosis and should be discontinued first",
+      "Vancomycin nephrotoxicity is unrelated to trough concentration or any concomitant antibiotic, so no specific combination deserves scrutiny"
+    ],
+    correct: 0,
+    explanation: "Vancomycin can accumulate to very high levels (>50 μg/mL) when higher MRSA trough targets are paired with declining kidney function, and nanospheric-vancomycin-containing casts have been described in vancomycin-associated AKI; the addition of piperacillin-tazobactam may potentiate vancomycin's nephrotoxicity, by a mechanism that remains unclear, which is why the combination deserves specific attention in a post-cardiac-surgery patient already at risk for AKI. Almost all antimicrobials need dose adjustment (or cessation) in AKI, with a short list of important exceptions: azithromycin, ceftriaxone, doxycycline, linezolid, moxifloxacin, nafcillin, and rifampin — so ceftriaxone needs no adjustment, making option A correct on both counts. Option B is wrong because it inverts the real interaction (piperacillin-tazobactam, not linezolid, is the one linked to potentiating vancomycin nephrotoxicity) and misclassifies linezolid, which is one of the dose-adjustment exceptions. Option C is wrong because azithromycin is not a classic ATN-associated drug (that list includes aminoglycosides, NSAIDs, ACEi/ARB, amphotericin, cisplatin, foscarnet, iodinated contrast, pentamidine, tenofovir, and zoledronic acid) and is itself one of the no-adjustment-needed exceptions. Option D is wrong — vancomycin nephrotoxicity risk is specifically tied to high trough levels and recognized potentiating combinations, not something to dismiss as unrelated to dosing or co-administered drugs.",
+    source: "Moore PK, Hsu RK, Liu KD. \"Management of Acute Kidney Injury: Core Curriculum 2018.\" Am J Kidney Dis. 2018;72(1), p. 139 (Boxes 1 and 2)."
+  },
+  {
+    id: "w13wed",
+    date: "2026-11-18",
+    day: "Wednesday",
+    level: 3,
+    levelLabel: "Level 3 · Surgical Physiology",
+    topic: "Cardioplegic Arrest — Why Hyperkalemia Protects the Myocardium",
+    stem: "During an on-pump CABG, after aortic cross-clamping, the perfusion team delivers cold, potassium-rich cardioplegia antegrade into the aortic root, and the heart promptly stops beating.\n\nWhat is the primary mechanism by which cardioplegia protects the myocardium during the cross-clamp (global ischemia) period?",
+    options: [
+      "The high extracellular potassium concentration depolarizes the resting membrane potential toward threshold, inactivating fast voltage-gated sodium channels and arresting the heart in diastole; this electromechanical arrest, combined with hypothermia, drives myocardial oxygen demand down to near-basal levels during the ischemic interval",
+      "Cardioplegia works by inducing a fine ventricular fibrillation, which has a lower myocardial oxygen demand than an organized diastolic arrest",
+      "The protective effect comes mainly from cardioplegia solution flushing coronary microemboli out of the coronary circulation, with its electrolyte content being incidental to protection",
+      "Retrograde delivery via the coronary sinus is required for cardioplegia to arrest the heart at all; antegrade aortic-root delivery cannot achieve electromechanical arrest"
+    ],
+    correct: 0,
+    explanation: "Hyperkalemic cardioplegia protects the arrested heart primarily through an electrophysiologic mechanism: the abnormally high extracellular K+ depolarizes resting myocardial membrane potential, which inactivates the fast Na+ channels needed to generate an action potential, producing arrest in diastole. A relaxed, electromechanically silent heart has dramatically lower oxygen demand than a beating one, and hypothermia further suppresses metabolic rate — together these allow the myocardium to tolerate the ischemic cross-clamp interval. Option B is a classic misconception: fibrillation is a disorganized, oxygen-costly state, not a low-demand one, which is exactly why cardioplegia is designed to produce arrest rather than fibrillation. Option C understates the actual protective mechanism — the electrolyte composition is the point of cardioplegia, not an incidental feature, though washout of debris is a secondary benefit of any cardioplegia delivery. Option D is wrong because antegrade aortic-root (or direct coronary ostial) delivery is the standard initial technique and does arrest the heart; retrograde coronary-sinus delivery is a valuable adjunct (e.g., with severe aortic regurgitation, diffuse coronary disease, or to supplement distribution beyond a stenosis) but is not required for arrest to occur.",
+    source: null
+  },
+  {
+    id: "w13thu",
+    date: "2026-11-19",
+    day: "Thursday",
+    level: 4,
+    levelLabel: "Level 4 · Mechanical Support Decision-Making",
+    topic: "Central vs. Peripheral Cannulation for Post-Cardiotomy VA-ECMO",
+    stem: "A patient cannot be weaned from cardiopulmonary bypass after a complex double-valve operation because of severe biventricular failure. The surgical team must choose between central VA-ECMO cannulation (cannulae placed directly in the right atrium and ascending aorta, chest left open or with delayed closure) and peripheral femoral-femoral VA-ECMO cannulation.\n\nWhich statement correctly compares the two strategies in this post-cardiotomy scenario?",
+    options: [
+      "Central cannulation gives large-bore, direct access with more effective left-ventricular decompression and avoids the retrograde-aortic-flow pattern that predisposes peripheral cannulation to differential hypoxia (Harlequin physiology) — but it requires the chest to remain open or undergo delayed closure, raising bleeding, mediastinitis, and tamponade risk; peripheral cannulation permits sternal closure but delivers retrograde flow that increases LV afterload and differential-hypoxia risk",
+      "Peripheral femoral-femoral cannulation is always the faster and preferred first option in post-cardiotomy shock, since the chest is already open and central access adds unnecessary steps",
+      "Central cannulation requires a lower systemic anticoagulation target than peripheral cannulation because of its larger cannula bore",
+      "Once central VA-ECMO is established, left-ventricular venting is never needed, because central cannulation inherently unloads the left ventricle"
+    ],
+    correct: 0,
+    explanation: "In post-cardiotomy shock with the chest already open, central cannulation is usually the more direct option and offers larger-bore flow with more effective right-atrial drainage and LV decompression, while avoiding the retrograde aortic flow pattern that predisposes femoral VA-ECMO to differential hypoxia (oxygenated retrograde flow from the femoral artery meeting deoxygenated antegrade native flow, most pronounced at the upper body/right arm) — at the cost of an open or delayed-closure chest and its attendant bleeding, infection, and tamponade risks. Peripheral cannulation avoids an open chest but increases LV afterload from retrograde flow and carries the differential-hypoxia risk, often requiring a separate venting strategy. Option B is wrong because, in this exact scenario (chest already open from the index operation), central access is typically the quicker and more direct route, not peripheral. Option C is wrong — anticoagulation targets on VA-ECMO are set by circuit and patient bleeding/thrombosis risk, not by cannulation site or bore size. Option D is wrong because LV distension can still occur with central cannulation if the native heart cannot eject against the combined native and ECMO-driven afterload; the decision to vent is based on evidence of LV distension, not on which cannulation strategy was chosen.",
+    source: null
+  },
+  {
+    id: "w13fri",
+    date: "2026-11-20",
+    day: "Friday",
+    level: 5,
+    levelLabel: "Level 5 · Expert Trial Literacy",
+    topic: "Vasopressin vs. Norepinephrine — Does Vasopressin Really Spare the Pulmonary Vasculature?",
+    stem: "A single-center, cluster-randomized, multiple-crossover trial in patients undergoing elective cardiac surgery tested a long-standing physiologic hypothesis: that treating intraoperative vasoplegic hypotension (MAP <70 mmHg with preserved cardiac index >2.2 L/min/m²) with vasopressin rather than norepinephrine would raise systemic pressure with less pulmonary vasoconstriction, thereby better preserving right ventricular function. 153 patients were analyzed (70 assigned to vasopressin, 83 to norepinephrine as the initial vasopressor), with the primary outcome being the time-weighted mean pulmonary-artery-pressure-to-systemic-MAP ratio and a secondary outcome of RV free wall strain by transesophageal echocardiography.\n\nWhat did the trial find?",
+    options: [
+      "No significant difference between vasopressin and norepinephrine in the pulmonary-to-systemic pressure ratio (difference 0.02; 95% CI, −0.02 to 0.05; P=.646) or in RV free wall strain (3.45%; 95% CI, 0.17%–6.73%; P=.078), with no significant interaction even in the subgroup with preoperative pulmonary hypertension — the trial did not support preferentially choosing vasopressin for a pulmonary-sparing effect",
+      "Vasopressin produced a significantly lower pulmonary-to-systemic pressure ratio than norepinephrine, confirming the laboratory-based hypothesis of selective pulmonary vasodilation",
+      "Norepinephrine caused significantly worse RV strain than vasopressin, establishing norepinephrine as contraindicated in cardiac surgery patients with pulmonary hypertension",
+      "The trial was stopped early for an unambiguous mortality benefit with vasopressin, establishing it as the preferred first-line vasopressor in cardiac surgery"
+    ],
+    correct: 0,
+    explanation: "Despite a biologically plausible rationale — vasopressin's V1-receptor-mediated vasoconstriction is theorized to spare the pulmonary vasculature relative to norepinephrine's alpha-1-mediated effects — this rigorously designed cluster-randomized crossover trial found no statistically significant difference between the two agents in the pulmonary-to-systemic pressure ratio or in RV strain, and no significant interaction by preoperative pulmonary hypertension status. This is a useful teaching case precisely because the mechanistic hypothesis is attractive and frequently cited at the bedside, yet the clinical trial data do not support it; the RV strain confidence interval (0.17%–6.73%) does not fully exclude a modest difference, so the honest reading is \"no evidence of benefit demonstrated here,\" not \"proven equivalent in all populations.\" Option B states the opposite of the actual (null) finding. Option C overclaims both statistical significance (the RV strain comparison was not significant, P=.078) and a contraindication the trial never establishes. Option D is fabricated — this was a hemodynamic/physiologic-outcome trial, not a mortality trial, and there is no early-stopping or mortality claim in the data.",
+    source: "Geube M, Abraham A, Kelava M, et al. \"Cardiopulmonary effects of vasopressin versus norepinephrine in patients undergoing cardiac surgery: A single-center, cluster-randomized crossover trial.\" J Thorac Cardiovasc Surg. 2026;171(6):1265-1274.e2. doi:10.1016/j.jtcvs.2025.11.009."
+  },
+  {
+    id: "w14mon",
+    date: "2026-11-23",
+    day: "Monday",
+    level: 1,
+    levelLabel: "Level 1 · Foundational Recognition",
+    topic: "Acute Type A Aortic Dissection — Recognizing the Surgical Emergency",
+    stem: "A 58-year-old presents to the ED with sudden-onset tearing chest pain radiating to the back, a blood pressure of 190/100 mmHg, and a new diastolic murmur. CT angiography confirms an intimal flap extending from the aortic root into the ascending aorta. The surgical team is being mobilized for emergent repair.\n\nWhile awaiting the OR, what is the most appropriate immediate medical management?",
+    options: [
+      "Permissive hypertension, to maintain organ perfusion pressure until surgery",
+      "Aggressive heparin anticoagulation, to prevent false-lumen thrombus propagation",
+      "IV beta-blockade (e.g., esmolol) titrated to reduce heart rate, with additional afterload reduction as needed to control blood pressure",
+      "Immediate thrombolytic therapy, to open the compressed true lumen"
+    ],
+    correct: 2,
+    explanation: "Acute Type A dissection involving the aortic root/ascending aorta is a surgical emergency because of the risk of rupture, tamponade, and coronary or cerebral malperfusion; the new diastolic murmur here suggests aortic regurgitation from annular involvement. While awaiting the OR, the goal is to reduce aortic wall shear stress by lowering both heart rate and blood pressure — beta-blockade first, to blunt the reflex tachycardia that a vasodilator alone would cause, then additional afterload reduction. Permissive hypertension (option A) does the opposite of what's needed — higher pressure increases wall shear stress and rupture risk. Anticoagulation (option B) and thrombolytics (option D) are both contraindicated in dissection; they promote bleeding into the dissected wall and intramural hematoma rather than helping it.",
+    source: null
+  },
+  {
+    id: "w14tue",
+    date: "2026-11-24",
+    day: "Tuesday",
+    level: 2,
+    levelLabel: "Level 2 · Guideline Literacy",
+    topic: "New STS Guideline — Grading the Strength of POAF-Prevention Strategies",
+    stem: "A patient develops new-onset atrial fibrillation on postoperative day 2 after CABG, hemodynamically stable with a controlled ventricular response. The APP team is reviewing which intraoperative strategies are worth adopting more routinely to prevent this in future patients, and asks specifically about posterior pericardiotomy.\n\nAccording to the 2026 STS Clinical Practice Guidelines for the Prevention and Treatment of New-Onset POAF After Cardiac Surgery, what Class of Recommendation does posterior pericardiotomy carry for POAF prevention?",
+    options: [
+      "Class I — should be performed in essentially all eligible patients",
+      "Class IIa — reasonable to perform, with moderate supporting evidence",
+      "Class IIb — may be considered, but evidence is weak or conflicting",
+      "Class III — not recommended; no demonstrated benefit"
+    ],
+    correct: 1,
+    explanation: "The 2026 STS guideline assigns posterior pericardiotomy a Class IIa recommendation for POAF prevention, alongside perioperative beta-blockers — \"reasonable,\" with moderate-quality supporting evidence, one notch below the guideline's strongest tier. That strongest tier (Class I) in this guideline is reserved for just two recommendations: perioperative oral amiodarone for prevention, and rhythm cardioversion specifically for hemodynamically unstable POAF — both are strategies with the most robust evidence behind them, which is why option A overstates posterior pericardiotomy's current evidence tier. The guideline's eight Class IIb recommendations reflect areas of real uncertainty (weaker or mixed data) — posterior pericardiotomy is a tier above that, not at it, so option C understates the evidence. Its three Class III recommendations are reserved for therapies with no demonstrated benefit, which does not describe posterior pericardiotomy, so option D is incorrect as well.",
+    source: "Chatterjee S, Grant MC, Hui DS, et al. \"The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and Treatment of New-Onset Postoperative Atrial Fibrillation After Cardiac Surgery.\" Ann Thorac Surg. 2026;122(2):255-277. doi:10.1016/j.athoracsur.2026.04.002."
+  },
+  {
+    id: "w14wed",
+    date: "2026-11-25",
+    day: "Wednesday",
+    level: 3,
+    levelLabel: "Level 3 · Nephrology in the CTICU",
+    topic: "The Creatinine Rise You Shouldn't Panic About",
+    stem: "A patient is post-op day 4 after durable LVAD implantation, still volume-overloaded with a 3.5 L positive net fluid balance since surgery. He is on an IV furosemide infusion, making excellent urine output, and his weight is trending down — but his serum creatinine has risen from 1.0 to 1.3 mg/dL over the last 48 hours. The overnight APP wants to hold diuretics \"to protect the kidneys.\"\n\nWhat is the best next step?",
+    options: [
+      "Hold furosemide until the creatinine returns to baseline, then cautiously restart",
+      "Continue diuresis — a creatinine rise that occurs alongside ongoing, effective decongestion is not, by itself, a reason to stop",
+      "Switch to isolated ultrafiltration, which is proven superior to IV diuretics for weight loss in this setting",
+      "Add metolazone only once the creatinine has normalized, to avoid compounding nephrotoxicity"
+    ],
+    correct: 1,
+    explanation: "A key, counterintuitive teaching point from the decongestion literature is that a spontaneous creatinine rise in decompensated heart failure predicts higher mortality and readmission, but an iatrogenic creatinine rise driven by effective diuresis is associated with decreased mortality as long as decongestion is actually occurring (ongoing urine output, falling weight) — exactly this patient's picture. Holding diuretics here (option A) would prolong volume overload, which is the more dangerous problem for a fresh LVAD-supported right ventricle than a modest creatinine bump. Isolated ultrafiltration (option C) was compared against IV diuretics in this literature and showed more adverse events without better decongestion — not a proven superior strategy. Waiting for the creatinine to normalize before adding metolazone (option D) reverses the actual teaching point; the creatinine trend is not the gating factor for escalating diuretic therapy when decongestion is working.",
+    source: "Novak JE, Ellison DH. \"Diuretics in States of Volume Overload: Core Curriculum 2022.\" Am J Kidney Dis. 2022;80(2), p. 272, Table 3."
+  },
+  {
+    id: "w14thu",
+    date: "2026-11-26",
+    day: "Thursday",
+    level: 4,
+    levelLabel: "Level 4 · Trial Literacy — Treating Vasoplegia",
+    topic: "Vasopressin vs. Norepinephrine as First-Line Therapy for Established Vasoplegic Syndrome",
+    stem: "A patient develops vasoplegic syndrome several hours after cardiopulmonary bypass for a complex valve repair: MAP 55 mmHg despite adequate volume status and a preserved cardiac index of 3.0 L/min/m², with low systemic vascular resistance on hemodynamic monitoring. The team is deciding between a vasopressin-based or norepinephrine-based first-line vasopressor strategy, with rescue norepinephrine available either way.\n\nA 2026 single-center RCT (Cui et al.) randomized 90 such patients to exactly this choice. Which outcome is accurately reported from that trial?",
+    options: [
+      "Norepinephrine-based therapy produced a significantly shorter hospital length of stay",
+      "Vasopressin-based therapy was associated with a shorter length of stay (7.0 vs. 8.0 days), higher MAP and systemic vascular resistance index at 12–24 hours, and faster lactate normalization, with balanced adverse event rates",
+      "The two strategies were statistically identical on every outcome measured",
+      "Vasopressin-based therapy had a significantly higher rate of adverse events"
+    ],
+    correct: 1,
+    explanation: "In this single-center RCT of 90 patients with established post-CPB vasoplegic syndrome, the vasopressin-based first-line strategy (0.01–0.1 U/min) showed a shorter hospital length of stay than the norepinephrine-based strategy (7.0 vs. 8.0 days, per-protocol P=.0036), higher MAP/SVRI at 12 and 24 hours, and faster lactate normalization, with adverse event rates balanced between arms — the opposite of options A and D, and inconsistent with \"no difference\" (option C). This is a different question from the already-published Geube et al. trial, which tested vasopressin vs. norepinephrine for intraoperative hypotension with preserved cardiac index and its effect on pulmonary hemodynamics — a null result in a different population asking a different question. As with any single-center RCT, this supports a vasopressin-first approach in established vasoplegia as one data point, not yet an adopted guideline standard.",
+    source: "Cui H, Meng Y, Peng S, et al. \"Vasopressin-Based Versus Norepinephrine-Based Strategy in Vasoplegic Syndrome After Cardiac Surgery: A Randomized Controlled Trial.\" J Intensive Care Med. 2026. doi:10.1177/08850666261467010."
+  },
+  {
+    id: "w14fri",
+    date: "2026-11-27",
+    day: "Friday",
+    level: 5,
+    levelLabel: "Level 5 · Expert Evidence Synthesis",
+    topic: "Reconciling Two Levosimendan Trials — Prophylaxis Is Not the Same Question as Treatment",
+    stem: "A patient 6 hours post-CABG develops low cardiac output syndrome (cardiac index 2.1 L/min/m²) despite adequate filling pressures, already on milrinone and low-dose norepinephrine. A fellow asks whether starting levosimendan now would be expected to reduce this patient's mortality risk, citing a 2024 Cochrane review that found a mortality benefit with levosimendan in cardiac surgery patients.\n\nWhich statement best reconciles the available evidence?",
+    options: [
+      "The Cochrane review's mortality benefit applies directly to this patient, since it specifically evaluated levosimendan as rescue therapy for already-established low cardiac output syndrome",
+      "The mortality signal in the Cochrane meta-analysis came almost entirely from trials giving levosimendan prophylactically (before or at the time of surgery) to prevent low cardiac output syndrome, not as treatment of it once established; a separate substudy of the CHEETAH trial giving levosimendan to patients with already-established post-CPB low cardiac output syndrome found no significant difference in long-term mortality",
+      "Levosimendan is proven superior to milrinone for treating established low cardiac output syndrome and should replace it in this patient",
+      "Guidelines now universally recommend levosimendan for all post-cardiac-surgery low cardiac output syndrome based on this evidence"
+    ],
+    correct: 1,
+    explanation: "The 2024 Cochrane review (29 RCTs, 3,307 patients) found that prophylactic levosimendan reduced the incidence of low cardiac output syndrome (RR 0.43) and probably reduced all-cause mortality (RR 0.65; number needed to treat of about 44 to prevent one death) compared with placebo — but the review itself notes that subgroup analysis traced the benefit mainly to preoperative/prophylactic dosing, and that guidelines still report a lack of evidence for routine pharmacologic prophylaxis. A separate, single-center substudy of the CHEETAH trial that gave levosimendan to patients with already-established low cardiac output syndrome after cardiopulmonary bypass found no significant difference in 1–5-year mortality (hazard ratio 1.59; 95% CI, 0.81–3.11). This patient already has established low cardiac output syndrome, so the prophylaxis-trial mortality signal does not transfer directly to his situation, making option A incorrect. No head-to-head trial has shown levosimendan superior to milrinone for treating established low cardiac output syndrome (option C incorrect), and no guideline has adopted routine levosimendan use given this inconsistent, low-to-moderate-certainty evidence (option D incorrect). The teaching point is a critical-appraisal one: \"prophylaxis\" and \"treatment\" are different clinical questions, and a meta-analysis answering the first does not automatically answer the second.",
+    source: "Gayatri D, Tongers J, Efremov L, et al. \"Prophylactic use of inotropic agents for the prevention of low cardiac output syndrome and mortality in adults undergoing cardiac surgery.\" Cochrane Database Syst Rev. 2024;11(11):CD013781. doi:10.1002/14651858.CD013781.pub2; and Boboshko V, Lomivorotov V, Ruzankin P, et al. \"Levosimendan in Patients with Low Cardiac Output Syndrome After Cardiac Surgery: A Substudy of the Multicenter Randomized CHEETAH Trial.\" J Cardiothorac Vasc Anesth. 2024;39(1):151-161. doi:10.1053/j.jvca.2024.10.003."
   }
 ];
 
